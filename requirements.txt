@@ -1,0 +1,6 @@
+Flask
+requests
+python-dotenv
+cryptography
+Flask-SQLAlchemy
+Flask-CORS
